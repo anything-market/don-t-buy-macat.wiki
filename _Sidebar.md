@@ -1,4 +1,6 @@
  ## Convention
+> [Coding](https://github.com/anything-market/don-t-buy-macat/wiki/Coding-Convetion)
+>
 >  [Issue](https://github.com/anything-market/don-t-buy-macat/wiki/Issue-Convention)
 >
 >  [Commit](https://github.com/anything-market/don-t-buy-macat/wiki/Commit-Convetion)
