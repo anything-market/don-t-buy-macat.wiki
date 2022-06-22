@@ -6,6 +6,7 @@
 >  [Commit](https://github.com/anything-market/don-t-buy-macat/wiki/Commit-Convetion)
 >
 >  [PR](https://github.com/anything-market/don-t-buy-macat/wiki/PR-Convention)
+>> [PR check list](https://github.com/anything-market/don-t-buy-macat/wiki/PR-check-list)
 >
 >  [Branch](https://github.com/anything-market/don-t-buy-macat/wiki/Branch-Naming-Convetion)
  ## 회의록
