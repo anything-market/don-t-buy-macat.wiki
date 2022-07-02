@@ -16,4 +16,4 @@
 >
 > [디자인 회의 220628](https://github.com/anything-market/don-t-buy-macat/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%ED%9A%8C%EC%9D%98-220628)
 >
-> [목표 설정 및 기술 확정 220702](https://github.com/anything-market/don-t-buy-macat/wiki/%ED%8C%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AA%A9%ED%91%9C-%EC%84%A4%EC%A0%95%EA%B3%BC-%EA%B8%B0%EC%88%A0-%ED%99%95%EC%A0%95-%ED%9A%8C%EC%9D%98-220702)
+> [목표 재설정 및 스택 확정 220702](https://github.com/anything-market/don-t-buy-macat/wiki/%ED%8C%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AA%A9%ED%91%9C-%EC%84%A4%EC%A0%95%EA%B3%BC-%EA%B8%B0%EC%88%A0-%ED%99%95%EC%A0%95-%ED%9A%8C%EC%9D%98-220702)
